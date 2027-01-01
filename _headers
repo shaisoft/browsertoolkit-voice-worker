@@ -1,0 +1,4 @@
+/*
+  Access-Control-Allow-Origin: https://browsertoolkit.blogspot.com
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Cross-Origin-Resource-Policy: cross-origin
