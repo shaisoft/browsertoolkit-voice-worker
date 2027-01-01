@@ -1,0 +1,14 @@
+{
+  "name": "browsertoolkit-voice-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.0.0"
+  }
+}
